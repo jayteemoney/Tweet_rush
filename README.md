@@ -287,7 +287,7 @@ Ethereum Sepolia (chain ID 11155111):
 
 ## Links
 
-- **Live app:** _add the deployed URL here_
+- **Live app:** [tweet-rushh.vercel.app](https://tweet-rushh.vercel.app/)
 - **Demo video:** [Watch on YouTube](https://youtu.be/sVoHAJ2cl1c)
 - **Pull request:** [#1](https://github.com/manoahLinks/Tweet_rush/pull/1)
 
