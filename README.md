@@ -288,7 +288,7 @@ Ethereum Sepolia (chain ID 11155111):
 ## Links
 
 - **Live app:** _add the deployed URL here_
-- **Demo video:** _add the video link here_
+- **Demo video:** [Watch on YouTube](https://youtu.be/sVoHAJ2cl1c)
 - **Pull request:** [#1](https://github.com/manoahLinks/Tweet_rush/pull/1)
 
 Built with [Zama FHEVM](https://docs.zama.org/protocol).
